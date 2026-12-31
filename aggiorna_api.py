@@ -1,5 +1,6 @@
 import os
 import json
+import time
 import base64
 import urllib.parse
 import requests
@@ -29,11 +30,11 @@ def save_db(data):
 
 def fetch_global_bee_news():
     queries = [
-        '"Aethina tumida" OR "small hive beetle" outbreak',
-        '"American foulbrood" OR "Paenibacillus larvae" outbreak',
-        '"Tropilaelaps" mite bees',
-        '"Varroa destructor" OR "European foulbrood" bee colony loss',
-        '"focolaio" api OR "peste americana" OR "Aethina tumida"'
+        '("Aethina tumida" OR "small hive beetle") outbreak when:7d',
+        '("American foulbrood" OR "Paenibacillus larvae") outbreak when:7d',
+        '"Tropilaelaps" bees when:7d',
+        '("Varroa destructor" OR "European foulbrood") bees when:7d',
+        '("focolaio" api OR "peste americana" OR "Aethina tumida") when:7d'
     ]
     rss_base = decode_url("aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL3NlYXJjaD9xPQ==")
     items = []
@@ -62,6 +63,8 @@ def fetch_global_bee_news():
                 })
         except Exception as e:
             print(f"Errore query {q}:", e)
+        
+        time.sleep(3)
             
     print(f"Segnalazioni grezze raccolte dal mondo: {len(items)}")
     return items
