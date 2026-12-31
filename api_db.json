@@ -1,4 +1,120 @@
 {
-  "processed_ids": [],
-  "outbreaks": []
+  "processed_ids": [
+    "bee_2157418384886717916",
+    "bee_-3279686128657140496",
+    "bee_2499756041632144969",
+    "bee_-6869113687094837929",
+    "bee_-9183432957600765418",
+    "bee_-5117609434211771433",
+    "bee_-8207637147020748760",
+    "bee_6066304731290903117",
+    "bee_8060429635763733712",
+    "bee_-1074304700450794881",
+    "bee_-4439871047699108970",
+    "bee_6258337904976875891",
+    "bee_-8720190887169301711",
+    "bee_9027407424883062686",
+    "bee_-1751067566989077755",
+    "bee_8804345714465829050",
+    "bee_986208856013426406",
+    "bee_2551813027773019651",
+    "bee_-406198535138300886",
+    "bee_6359701688867446215",
+    "bee_3591730180833074114",
+    "bee_7474038774585253208",
+    "bee_-1606142743150741844",
+    "bee_-6889813237812509455"
+  ],
+  "outbreaks": [
+    {
+      "outbreak_id": "bee_fresno_2026",
+      "disease": "Varroa",
+      "title": "Catastrofiche perdite di colonie di api a Fresno e nella Central Valley",
+      "country": "Stati Uniti",
+      "lat": 36.7468,
+      "lon": -119.7726,
+      "severity": 5,
+      "last_updated": "2026-12-31 15:46 UTC",
+      "updates": [
+        {
+          "time": "2026-12-31 15:46 UTC",
+          "text": "Gli apicoltori e gli agricoltori della Valle di Fresno in California affrontano perdite catastrofiche di colonie di api, minacciando l'imminente impollinazione delle mandorle. La pressione dei parassiti e le difficoltà di gestione sanitaria stanno mettendo a dura prova il settore.",
+          "source": "Fresno Bee",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzQTd2ZWllaHFWM3hVZHA1NjNvWTEzY3cyVmFmTWlFWkZiSm13X0NhVFYwUDRWcEg0eldtSVBDNlVYV3R0WE16cFdHLW5KVUhFNm0tN1FHWXZrUmZKV2wzQjZNRVNlVmZKMFM5SXo1cUUyRkdZaTZOYnc5WWpEd9IBfkFVX3lxTE15bThvNFl4M0hiWHQyVmFkcTA1c3k4ZVpJN2gxazBSS21jQUJ3ZEdxaE5HSmVfaVFOYURsRlptUWx6dUc0cUZYOWRyYTRoYTl5Nmt4NXJhdkFycFZneWFrWS1zMGZSME94ZUZIZXZGdDVJVGFpLVJDSnU4OGtRZw?oc=5"
+        }
+      ]
+    },
+    {
+      "outbreak_id": "bee_erbil_2024",
+      "disease": "Peste Americana",
+      "title": "Devastante focolaio di peste americana nella regione di Balakayati, Erbil",
+      "country": "Iraq",
+      "lat": 36.6564,
+      "lon": 44.6083,
+      "severity": 5,
+      "last_updated": "2026-12-31 15:46 UTC",
+      "updates": [
+        {
+          "time": "2026-12-31 15:46 UTC",
+          "text": "Un'epidemia di peste americana ha distrutto l'80% degli alveari nella regione di Balakayati a Erbil. L'evento sta causando perdite catastrofiche per gli apicoltori locali, che richiedono interventi sanitari urgenti.",
+          "source": "964media",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBpVjBYOGcxMkNrdnNBNWgzNXR1OXIyV2M3S1Nnbjdzc0FIZmJPM1RwNUZCV1pEeEVsc1ZMNGh5dFU1dnZ2?oc=5"
+        }
+      ]
+    },
+    {
+      "outbreak_id": "bee_berlin_2023",
+      "disease": "Peste Americana",
+      "title": "Focolaio di peste americana a Berlino",
+      "country": "Germania",
+      "lat": 52.52,
+      "lon": 13.405,
+      "severity": 3,
+      "last_updated": "2026-12-31 15:46 UTC",
+      "updates": [
+        {
+          "time": "2026-12-31 15:46 UTC",
+          "text": "Le autorità di Berlino hanno confermato un focolaio di peste americana (Paenibacillus larvae) tra le api locali. Sono state stabilite zone di protezione e restrizioni sulla movimentazione degli alveari nell'area interessata.",
+          "source": "Berlin.de",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVnpxT1JzM3FtRnBERjRlUEQ4TGxBVTFpSmxuSDNfMmVMakR0MVNEemViTXFONFVjYU51Z3c1THU3R2R3Vy1QaEtNeEJ3eVlOWEswa3VmU2kzRkVmSVZxMXp1OVAzY2ZWblExMXhOWmxqWlluQ09nN0FxTFpBdTh4WFB0WWE5dXFhbXBxdk1YbWdXdE5scm44Qnd3?oc=5"
+        }
+      ]
+    },
+    {
+      "outbreak_id": "bee_eng_2024",
+      "disease": "Peste Americana",
+      "title": "Grave focolaio di malattia apistica nel Nord Est dell'Inghilterra",
+      "country": "Regno Unito",
+      "lat": 55.006,
+      "lon": -1.6099,
+      "severity": 4,
+      "last_updated": "2026-12-31 15:46 UTC",
+      "updates": [
+        {
+          "time": "2026-12-31 15:46 UTC",
+          "text": "Gli alveari del Nord Est dell'Inghilterra sono stati colpiti dalla peggiore epidemia di malattia delle api registrata negli ultimi dieci anni. Sono in corso rigorose ispezioni veterinarie e misure di contenimento per arrestare il contagio.",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wYTZ6SDBrUjdmMUUwTkJKWGdYWGk4ZHRhTFN1X0x1d3NVenZXNmFvUkhVUVRubHZpeXFFTkJKTnQyUUhYc2l3Y1p2Ym5tTzY3Z3lPQlRxRHhQQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "outbreak_id": "bee_sco_2026",
+      "disease": "Peste Americana",
+      "title": "Focolaio di Peste Americana in Scozia",
+      "country": "Regno Unito",
+      "lat": 56.4907,
+      "lon": -4.2026,
+      "severity": 4,
+      "last_updated": "2026-12-31 15:46 UTC",
+      "updates": [
+        {
+          "time": "2026-12-31 15:46 UTC",
+          "text": "Una pericolosa infezione di peste americana è stata scoperta in un alveare in Scozia. Le autorità sanitarie apistiche stanno monitorando la situazione per prevenire la diffusione del batterio Paenibacillus larvae nella regione.",
+          "source": "The Herald",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVd2Tkd4QzF4X0MzZUxYSUR4TVExTTJnQkRlSE5GSG14aG5HU1REcmxxWmZxczQ5RDlGY3AxOEdJTzBReGloYUZtNTJfbFFENlZCMVY0UV9PYWRKd1p6T3MwVmpGdm8tRTh5Rlg4MFJlWDQ3NmRyemVpSDNtUHRaMVBLNF96TDJpNTNYSmlXSmpBTl9WTnB5anExSEtFeGdp?oc=5"
+        }
+      ]
+    }
+  ]
 }
